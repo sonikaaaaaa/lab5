@@ -71,3 +71,4 @@ CREATE INDEX idx_fact_sales_date ON Fact_Sales(date_key);
 CREATE INDEX idx_fact_sales_product ON Fact_Sales(product_key);
 CREATE INDEX idx_fact_sales_customer ON Fact_Sales(customer_key);
 CREATE INDEX idx_fact_sales_manager ON Fact_Sales(manager_key);
+CREATE INDEX idx_fact_sales_order ON Fact_Sales(order_number);
